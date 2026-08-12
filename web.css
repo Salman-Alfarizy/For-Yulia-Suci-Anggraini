@@ -1,0 +1,209 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ffd6e7, #e8d7ff);
+    min-height: 100vh;
+}
+
+
+/* =========================
+   HALAMAN PEMBUKA
+========================= */
+
+#opening {
+    position: fixed;
+    inset: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #ff9fc5,
+        #c9a7ff
+    );
+
+    z-index: 10;
+
+    transition: opacity 1s ease;
+}
+
+
+.opening-box {
+    width: 90%;
+    max-width: 420px;
+
+    padding: 40px 25px;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.9);
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+
+.envelope {
+    font-size: 70px;
+
+    animation: floating 2s infinite ease-in-out;
+}
+
+
+.opening-box h1 {
+    color: #d63384;
+}
+
+
+.opening-box p {
+    color: #555;
+}
+
+
+#openButton {
+    margin-top: 20px;
+
+    padding: 14px 28px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: #d63384;
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+#openButton:hover {
+    transform: scale(1.05);
+    background: #b82b70;
+}
+
+
+/* =========================
+   SURAT
+========================= */
+
+#letter {
+    display: none;
+
+    min-height: 100vh;
+
+    padding: 40px 15px;
+}
+
+
+.card {
+    width: 100%;
+    max-width: 600px;
+
+    margin: auto;
+
+    padding: 30px;
+
+    background: rgba(255, 255, 255, 0.95);
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.15);
+
+    text-align: center;
+
+    animation: muncul 1.2s ease;
+}
+
+
+.card h1 {
+    color: #d63384;
+
+    margin-bottom: 25px;
+}
+
+
+.card h2 {
+    color: #444;
+
+    margin-top: 25px;
+}
+
+
+.card p {
+    color: #555;
+
+    line-height: 1.8;
+
+    text-align: left;
+}
+
+
+.photo {
+    width: 100%;
+    max-width: 400px;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+.closing {
+    margin-top: 30px;
+
+    text-align: center !important;
+
+    font-style: italic;
+
+    color: #d63384 !important;
+}
+
+
+/* =========================
+   ANIMASI
+========================= */
+
+@keyframes floating {
+
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+
+}
+
+
+@keyframes muncul {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
